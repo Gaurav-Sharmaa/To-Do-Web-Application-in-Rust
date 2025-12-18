@@ -1,0 +1,6 @@
+[package]
+name = "To_Do_Web_Application"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
